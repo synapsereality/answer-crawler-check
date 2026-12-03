@@ -3,7 +3,7 @@
 Releases before 0.1.4 are described on the
 [GitHub releases page](https://github.com/synapsereality/answer-crawler-check/releases).
 
-## 0.1.4, not released yet
+## 0.1.4, 2026-12-03
 
 ### Faster matching of rules with a wildcard
 
